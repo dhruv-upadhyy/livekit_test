@@ -1,0 +1,14 @@
+[project]
+name = "livekit-voice-provider-demo"
+version = "0.1.0"
+description = "Minimal LiveKit voice agent demo with Cerebras, Groq, and ElevenLabs support."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "livekit-agents[openai,groq,elevenlabs,silero,turn-detector]~=1.4",
+  "livekit-plugins-noise-cancellation~=0.2",
+  "python-dotenv>=1.0,<2.0",
+]
+
+[tool.uv]
+package = false
